@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análise Técnica: Motores V6, V7, V8 e V12</title>
+    <style>
+        :root {
+            --bg-color: #0d0e12;
+            --card-bg: #1c1e24;
+            --text-color: #a0a5b5;
+            --title-color: #ffffff;
+            --accent-color: #ff3e3e;
+            --accent-glow: rgba(255, 62, 62, 0.2);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,0.85), rgba(13,14,18,1)), url('https://unsplash.com') no-repeat center center/cover;
+            padding: 80px 20px 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            color: var(--title-color);
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+            color: #707585;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .motor-section {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            padding: 40px;
+            margin-bottom: 40px;
+            border-left: 5px solid var(--accent-color);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .motor-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #2d313d;
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+        }
+
+        .motor-title {
+            font-size: 2.2rem;
+            color: var(--title-color);
+            font-weight: 800;
+        }
+
+        .motor-subtitle {
+            font-size: 1rem;
+            text-transform: uppercase;
+            background-color: rgba(255, 62, 62, 0.1);
+            color: var(--accent-color);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+            .motor-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 10px;
+            }
+        }
+
+        .explanation p {
+            margin-bottom: 20px;
+            font-size: 1.05rem;
+            text-align: justify;
+        }
+
+        .explanation strong {
+            color: var(--title-color);
+        }
+
+        .specs-box {
+            background-color: #13151a;
+            border-radius: 8px;
+            padding: 25px;
+            height: fit-content;
+            border: 1px solid #232730;
+        }
+
+        .specs-box h3 {
+            color: var(--title-color);
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .specs-list {
+            list-style: none;
+        }
+
+        .specs-list li {
+            font-size: 0.95rem;
+            margin-bottom: 12px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .specs-list .label {
+            color: #626775;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        .specs-list .value {
+            color: #e2e4e9;
+            font-weight: 600;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #090a0d;
+            color: #4e525e;
+            font-size: 0.9rem;
+            border-top: 1px solid #13151a;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Dossiê Técnico: Motores em V</h1>
+        <p>Uma análise profunda sobre a engenharia, o comportamento físico e o legado histórico das principais configurações de cilindros em ângulo.</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Bloco V6 -->
+        <section class="motor-section">
+            <div class="motor-header">
+                <div class="motor-title">Configuração V6</div>
+                <div class="motor-subtitle">Equilíbrio & Versatilidade</div>
+            </div>
+            <div class="content-grid">
+                <div class="explanation">
+                    <p>O motor <strong>V6</strong> possui seis cilindros divididos em duas bancadas de três, geralmente posicionadas em ângulos de 60 ou 90 graus. Ele surgiu como uma solução de engenharia para substituir os motores de seis cilindros em linha, que eram muito longos e dificultavam o design aerodinâmico e o aproveitamento de espaço no cofre do motor.</p>
+                    <p><strong>Explicação Técnica:</strong> Devido ao número par de cilindros em cada bancada (3), o V6 apresenta forças de inércia primárias e secundárias desbalanceadas por natureza. Para corrigir essa vibração crônica, os engenheiros utilizam eixos balanceadores contra-rotativos. Quando acoplados a turbocompressores modernos, os motores V6 conseguem entregar a potência de um V8 antigo com um consumo de combustível drasticamente menor, tornando-se o padrão da indústria para esportivos modernos.</p>
+                </div>
+                <div class="specs-box">
+                    <h3>Ficha Técnica</h3>
+                    <ul class="specs-list">
+                        <li><span class="label">Ângulo Comum</span><span class="value">60° ou 90°</span></li>
+                        <li><span class="label">Ordem de Ignição</span><span class="value">1-2-3-4-5-6 (Variável)</span></li>
+                        <li><span class="label">Vantagem Principal</span><span class="value">Tamanho compacto / Peso reduzido</span></li>
+                        <li><span class="label">Ícone Automotivo</span><span class="value">Nissan GT-R (VR38DETT)</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bloco V7 -->
+        <section class="motor-section">
+            <div class="motor-header">
+                <div class="motor-title">Configuração V7</div>
+                <div class="motor-subtitle">Anomalia da Engenharia</div>
+            </div>
+            <div class="content-grid">
+                <div class="explanation">
+                    <p>O motor <strong>V7</strong> é um dos conceitos mais exóticos e raros da história da engenharia mecânica. Motores com número ímpar de cilindros total (como os de 3 ou 5 cilindros) são comuns em linha, mas dividi-los em uma arquitetura em "V" cria uma assimetria física extrema: uma bancada fica com 4 cilindros e a outra com 3.</p>
+                    <p><strong>Explicação Técnica:</strong> Motores precisam de simetria para anular as forças geradas pelo movimento de subida e descida dos pistões. No V7, o peso desigual e o tempo de ignição alternado entre as bancadas geram forças de torção massivas que tendem a destruir o virabrequim. O uso mais famoso dessa arquitetura não ocorreu em carros, mas sim nas pistas de Moto GP com a lendária motocicleta <strong>Honda RC211V</strong> no início dos anos 2000, onde o design compacto compensava a complexidade de balanceamento.</p>
+                </div>
+                <div class="specs-box">
+                    <h3>Ficha Técnica</h3>
+                    <ul class="specs-list">
+                        <li><span class="label">Ângulo Comum</span><span class="value">75.5° (Protótipo Honda)</span></li>
+                        <li><span class="label">Distribuição</span><span class="value">4 cilindros frente / 3 trás</span></li>
+                        <li><span class="label">Vantagem Principal</span><span class="value">Centralização de massa extrema</span></li>
+                        <li><span class="label">Ícone de Pista</span><span class="value">Honda RC211V (Motociclismo)</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bloco V8 -->
+        <section class="motor-section">
+            <div class="motor-header">
+                <div class="motor-title">Configuração V8</div>
+                <div class="motor-subtitle">Força Bruta & Tradição</div>
+            </div>
+            <div class="content-grid">
+                <div class="explanation">
+                    <p>O <strong>V8</strong> é o símbolo máximo da cultura automotiva de alta performance. Com duas bancadas de quatro cilindros dispostas quase sempre em um ângulo perfeito de 90 graus, este motor oferece uma entrega de torque massiva e imediata, além de um ronco característico que dita o ritmo de Muscle Cars e Superesportivos.</p>
+                    <p><strong>Explicação Técnica:</strong> Existem dois tipos principais de virabrequim para o V8. O <em>Crossplane</em> (plano cruzado), usado em carros americanos, possui contrapesos pesados que geram o famoso ronco borbulhante e excelente torque em baixas rotações. O <em>Flatplane</em> (plano único), usado por marcas como Ferrari e McLaren, funciona como dois motores de 4 cilindros colados. Ele vibra mais, porém é muito mais leve, permitindo que o motor suba de giro extremamente rápido e alcance rotações altíssimas com um som agudo semelhante ao de um Fórmula 1.</p>
+                </div>
